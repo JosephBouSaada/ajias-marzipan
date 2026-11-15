@@ -943,6 +943,57 @@ p {
   color: var(--ink-500);
   font-variant-numeric: tabular-nums;
 }
+
+/* Ajia's story keeps the maker visible without turning the page into a
+   second gallery. The stagger follows the workbench rhythm of the photos. */
+.maker-story {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+.maker-story__photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.5vw, 1.25rem);
+  align-items: start;
+}
+.maker-story__photo:nth-child(2) {
+  margin-top: clamp(1.5rem, 4vw, 3.5rem);
+}
+.maker-story__photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.maker-story__photo figcaption {
+  min-height: 4.5rem;
+  display: flex;
+  align-items: center;
+}
+.maker-story__photo .plate__d {
+  margin-top: 0;
+}
+@media (max-width: 860px) {
+  .maker-story {
+    grid-template-columns: 1fr;
+  }
+  .maker-story__photos {
+    max-width: 44rem;
+  }
+}
+@media (max-width: 520px) {
+  .maker-story__photos {
+    gap: 0.65rem;
+  }
+  .maker-story__photo:nth-child(2) {
+    margin-top: 1.25rem;
+  }
+  .maker-story__photo figcaption {
+    min-height: 5.5rem;
+    padding-inline: 0.75rem;
+  }
+}
 .dims {
   display: inline-flex;
   align-items: center;
@@ -1074,11 +1125,38 @@ p {
 .paste .facts dd small {
   color: var(--ink-500);
 }
+@media (max-width: 1100px) {
+  .facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .facts > div {
+    border-bottom: 1px solid rgba(201, 162, 39, 0.18);
+  }
+  .facts > div:nth-child(odd) {
+    padding-left: 0;
+  }
+  .facts > div:nth-child(even) {
+    padding-right: 0;
+    border-right: 0;
+  }
+  .facts > div:nth-last-child(-n + 2) {
+    border-bottom: 0;
+  }
+}
 @media (max-width: 700px) {
+  .facts {
+    grid-template-columns: 1fr;
+  }
   .facts > div {
     border-right: 0;
     border-bottom: 1px solid rgba(201, 162, 39, 0.18);
     padding: var(--s-5) 0;
+  }
+  .facts > div:nth-child(n) {
+    padding-inline: 0;
+  }
+  .facts > div:nth-last-child(2) {
+    border-bottom: 1px solid rgba(201, 162, 39, 0.18);
   }
   .facts > div:last-child {
     border-bottom: 0;
@@ -1757,7 +1835,7 @@ p {
 .spread--flip .spread__art {
   order: -1;
 }
-.spread__say h2 {
+.spread__say :is(h1, h2) {
   font-size: var(--t-xxl);
 }
 .spread__say > p {

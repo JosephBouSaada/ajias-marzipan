@@ -62,7 +62,6 @@ const MAP = {
   // ── weddings ─────────────────────────────────────────────────────────────
   "IMG_20210407_095341655.jpg": "wedding-couple-pair",
   "IMG_20210407_095413425.jpg": "wedding-couple-single",
-  "IMG_20210218_192007720.jpg": "wedding-plaque",
   "IMG_20210410_115806749.jpg": "wedding-couple-favor",
 
   // ── first communion ──────────────────────────────────────────────────────
@@ -75,11 +74,9 @@ const MAP = {
   "IMG20251128233151.jpg": "dahlia-tray-alt",
 
   // ── fruit ────────────────────────────────────────────────────────────────
-  "IMG_20210426_145700524.jpg": "grapes-colored-plate",
   "IMG_20210426_145710893.jpg": "grapes-colored-wide",
   "IMG_20210428_091258226.jpg": "grapes-wrapped-three",
   "IMG_20210428_213357381~2.jpg": "roses-colored-glass",
-  "20200304_210556.jpg": "grapes-white-leaf",
   "IMG_20210430_155742540.jpg": "fruit-box-mixed",
   "IMG_20210430_155640404.jpg": "grapes-purple-tray",
 
@@ -87,10 +84,8 @@ const MAP = {
   "IMG20251123094148.jpg": "christmas-tray-round",
   "IMG20251123180045.jpg": "christmas-plate-gold",
   "IMG20251123102450~2.jpg": "christmas-box-assorted",
-  "IMG_20201217_114415932.jpg": "christmas-box-open",
   "IMG_20201217_114436653.jpg": "christmas-box-grid",
   "IMG_20201217_114759344.jpg": "christmas-box-ornament",
-  "IMG_20201217_114826511.jpg": "christmas-box-snowman",
   "IMG_20201217_114606184.jpg": "christmas-hearts-plate",
   "IMG_20201217_114645208.jpg": "christmas-hearts-tree",
   "20191220_214754.jpg": "christmas-tray-coral",
@@ -100,10 +95,7 @@ const MAP = {
   "IMG_20260401_164229.jpg": "easter-bag-pastel",
 
   // ── chocolate-dipped ─────────────────────────────────────────────────────
-  "IMG20251128235537.jpg": "chocolate-jar-dark",
   "IMG20251128235355.jpg": "chocolate-jar-open",
-  "IMG20251128235520.jpg": "chocolate-jar-milk",
-  "IMG20251123175923.jpg": "flower-jar-glass",
 
   // ── assorted gift boxes ──────────────────────────────────────────────────
   "IMG_20200624_193334549_MP.jpg": "box-pastel-cups",
@@ -114,12 +106,20 @@ const MAP = {
   // ── party & custom ───────────────────────────────────────────────────────
   "20200304_225008.jpg": "party-teal-tray",
 
-  // ── process ──────────────────────────────────────────────────────────────
-  "IMG_20210410_073544036.jpg": "process-tray-plain",
 };
 
 /** Present in assets/ but deliberately never published. */
 const EXCLUDED = new Set([
+  // Retired site photos kept only in the raw archive.
+  "IMG_20210218_192007720.jpg",
+  "IMG_20210426_145700524.jpg",
+  "20200304_210556.jpg",
+  "IMG_20201217_114415932.jpg",
+  "IMG_20201217_114826511.jpg",
+  "IMG20251128235537.jpg",
+  "IMG20251128235520.jpg",
+  "IMG20251123175923.jpg",
+  "IMG_20210410_073544036.jpg",
   "Screenshot_20200211-115813_Gallery.jpg", // phone gallery app UI
   "Screenshot_20200211-115821_Gallery.jpg", // phone gallery app UI
   "Screenshot_2026-05-15-14-58-11-53_965bbf4d18d205f782c6b8409c5773a4.jpg", // photos app chrome

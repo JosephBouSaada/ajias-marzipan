@@ -13,3 +13,6 @@
 .idea/
 *.swp
 node_modules/
+
+# Local photo intake and original-image archive.
+working folder/
