@@ -944,54 +944,50 @@ p {
   font-variant-numeric: tabular-nums;
 }
 
-/* Ajia's story keeps the maker visible without turning the page into a
-   second gallery. The stagger follows the workbench rhythm of the photos. */
-.maker-story {
+/* Editorial introduction: a quiet biography beside one uninterrupted image. */
+.about-intro {
+  padding-top: clamp(4rem, 8vw, 7.5rem);
+}
+.about-intro__grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-  gap: clamp(2rem, 5vw, 4.5rem);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(3rem, 7vw, 7rem);
   align-items: center;
 }
-.maker-story__photos {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(0.75rem, 1.5vw, 1.25rem);
-  align-items: start;
+.about-intro__copy {
+  max-width: 36rem;
 }
-.maker-story__photo:nth-child(2) {
-  margin-top: clamp(1.5rem, 4vw, 3.5rem);
+.about-intro__copy .rule {
+  max-width: 8rem;
 }
-.maker-story__photo img {
+.about-intro__copy h1 {
+  margin-top: 1.25rem;
+}
+.about-intro__copy p {
+  max-width: 35rem;
+  margin-top: 1.15rem;
+  color: var(--ink-600);
+  font-size: var(--t-sm);
+  line-height: 1.75;
+}
+.about-intro__portrait {
+  margin: 0;
+  overflow: hidden;
+  background: var(--paste-200);
+}
+.about-intro__portrait img {
+  display: block;
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
 }
-.maker-story__photo figcaption {
-  min-height: 4.5rem;
-  display: flex;
-  align-items: center;
-}
-.maker-story__photo .plate__d {
-  margin-top: 0;
-}
 @media (max-width: 860px) {
-  .maker-story {
+  .about-intro__grid {
     grid-template-columns: 1fr;
+    gap: 2.5rem;
   }
-  .maker-story__photos {
-    max-width: 44rem;
-  }
-}
-@media (max-width: 520px) {
-  .maker-story__photos {
-    gap: 0.65rem;
-  }
-  .maker-story__photo:nth-child(2) {
-    margin-top: 1.25rem;
-  }
-  .maker-story__photo figcaption {
-    min-height: 5.5rem;
-    padding-inline: 0.75rem;
+  .about-intro__portrait {
+    width: min(100%, 36rem);
   }
 }
 .dims {
