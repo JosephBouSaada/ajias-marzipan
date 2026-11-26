@@ -952,7 +952,7 @@ p {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: clamp(3rem, 7vw, 7rem);
-  align-items: center;
+  align-items: start;
 }
 .about-intro__copy {
   max-width: 36rem;
